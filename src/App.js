@@ -6,7 +6,7 @@ import Applicationtab from './Components/ApplicationComponent/ApplicationTabs/Ap
 
 function App() {
   return (
-    <div className="app-layout">
+    <div >
       {/* Header */}
       <HeaderContainer />
 

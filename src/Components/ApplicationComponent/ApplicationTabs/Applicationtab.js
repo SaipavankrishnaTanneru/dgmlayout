@@ -1,5 +1,10 @@
 import React from "react";
 import "./Applicationtab.css";
+import CampusGraph from "../Graphs/CampusGraph";
+import DgmGraph from "../Graphs/DgmGraph";
+import ZoneGraph from "../Graphs/ZoneGraph";
+import styleanim from "../../../Asserts/Graphs/Group 16.png";
+import category from "../../../Asserts/Graphs/Category.png";
 
 const tabs = [
   { key: "analytics", label: "Analytics", content: "Analytics Content" },
@@ -43,13 +48,32 @@ const ApplicationTabs = () => {
             {tab.key === "distribute" ? (
               <>
                 <div className="top-section d-flex">
+                  {/* Form Section */}
                   <section className="form-section flex-fill p-3 border">
                     <h3>Application Form Section</h3>
                   </section>
-                  <aside className="graph-section flex-fill p-3 border ms-3">
-                    <h3>Previous Year Graph</h3>
-                  </aside>
+
+                  {/* Graph Section */}
+                  <div className="graph-section flex-fill p-3 border ms-3">
+                    {/* Heading with category icon */}
+                    <h2>
+                      <img src={category} className="category" alt="category" />
+                      Previous Year Graph
+                    </h2>
+
+                    {/* Graphs */}
+                    <DgmGraph />
+                    <ZoneGraph />
+                    <CampusGraph />
+
+                    {/* Style animation bottom */}
+                    <figure className="styleanim-wrapper">
+                      <img src={styleanim} className="styleanim" alt="styleanim" />
+                    </figure>
+                  </div>
                 </div>
+
+                {/* Table Section */}
                 <section className="table-section mt-3 p-3 border">
                   <h3>Distributed Applications Table</h3>
                 </section>

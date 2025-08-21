@@ -1,17 +1,15 @@
 .application-tabs {
   display: flex;
   flex-direction: column;
-  align-items: flex-start; /* Align left, not center */
+  align-items: flex-start; /* Align left */
 }
 
 .application-tabs__nav {
   border-radius: 8px;
   border: 1px solid #d2d2d2;
   background: #f7f7f7;
-  display: inline-flex;   /* shrink to content width */
+  display: inline-flex; /* shrink to content */
   padding: 4px;
-  justify-content: flex-start;
-  align-items: center;
   gap: 2px;
 }
 
@@ -32,5 +30,24 @@
 
 .application-tabs__content {
   margin-top: 1rem;
-  width: 100%; /* Full content width below tabs */
+  width: 100%; 
+}
+
+.graph-section {
+  width: 336px;
+}
+
+.graph-section h2 {
+  color: #56555C;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  display: flex;
+  align-items: center;
+  gap: 6px; /* spacing between icon & text */
+}
+
+.form-section {
+  width: 816px;
 }

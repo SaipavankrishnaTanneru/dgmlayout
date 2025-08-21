@@ -1,0 +1,21 @@
+.dgm-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.dgm-header-icon {
+  width: 22px;
+  height: 22px;
+  filter: drop-shadow(1px 1px 2px #aaa);
+}
+
+.dgm-header-title {
+  color: #2D2D2D;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}

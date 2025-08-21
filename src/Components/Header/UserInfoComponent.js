@@ -4,9 +4,9 @@ import './Userinfo.css';
 
 const UserInfoComponent = () => {
   return (
-    <div className="user-info d-flex align-items-center justify-content-end p-2">
-      {/* Notification Bell SVG */}
-      <div className="me-3 bell-icon">
+    <div className="user-info">
+      {/* Bell Icon */}
+      <div className="bell-icon me-3">
         <svg
           xmlns="http://www.w3.org/2000/svg"
           width="25"
@@ -28,22 +28,28 @@ const UserInfoComponent = () => {
         </svg>
       </div>
 
-      {/* Profile Image + Info */}
-      <div className=" userinfo d-flex align-items-center">
-        <img
-          src={profileimg}
-          alt="Profile"
-          className="profile-img me-2"
-        />
+      {/* Profile Info */}
+      <div className="userinfo d-flex align-items-center">
+        <img src={profileimg} alt="Profile" className="profile-img me-2" />
         <div className="user-details text-start">
           <div className="username">Sai Pavan</div>
           <div className="role">role</div>
         </div>
-
-        {/* Dropdown Icon */}
-        <svg xmlns="http://www.w3.org/2000/svg" width="21" height="20" viewBox="0 0 21 20" fill="none">
-  <path d="M5.5 7.5L10.5 12.5L15.5 7.5" stroke="#344054" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="21"
+          height="20"
+          viewBox="0 0 21 20"
+          fill="none"
+        >
+          <path
+            d="M5.5 7.5L10.5 12.5L15.5 7.5"
+            stroke="#344054"
+            strokeWidth="1.67"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
       </div>
     </div>
   );

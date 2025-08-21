@@ -34,7 +34,7 @@ const Sidebar = () => {
   ];
 
   return (
-    <aside className="sidebar mt-5">
+    <aside className="sidebar">
       <ul className="menu">
         {menuItems.map((item) => (
           <li key={item.id} className="menu-item">

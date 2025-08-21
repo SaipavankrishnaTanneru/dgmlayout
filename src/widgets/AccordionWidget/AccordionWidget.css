@@ -1,0 +1,30 @@
+.accordion-widget {
+  border-radius: 8px;
+  border: 1px solid #eee;
+  background: #fff;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05); 
+}
+
+.accordion-header {
+  display: flex;                 
+  justify-content: space-between; 
+  align-items: center;            
+  padding: 0.5rem;                
+  font-size: 14px;
+  font-weight: 600;               
+  user-select: none;
+  cursor: pointer;
+}
+
+.accordion-title {
+  font-weight: 400; 
+}
+
+.accordion-toggle-icon {
+  transition: transform 0.2s ease-in-out;
+}
+
+.accordion-body {
+  padding: 1rem; 
+}

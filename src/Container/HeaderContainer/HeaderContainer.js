@@ -7,9 +7,14 @@ import '../../Components/Header/Header.css';
 const HeaderContainer = () => {
   return (
     <header className="top_header">
-      <LogoComponent />
-      <SearchComponent />
-      <UserInfoComponent />
+      <div className="logo-item">
+        <LogoComponent />
+      </div>
+
+      <div className="left_header">
+        <SearchComponent />
+        <UserInfoComponent />
+      </div>
     </header>
   );
 };
